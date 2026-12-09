@@ -44,7 +44,7 @@ return {
 			formatters = {
 				oxfmt = {
 					condition = function(_, ctx)
-						return vim.fs.find({ ".oxfmtrc.json", ".oxfmtrc.jsonc" }, {
+						return vim.fs.find({ ".oxfmtrc.json", ".oxfmtrc.jsonc", "oxfmt.config.ts" }, {
 							path = ctx.filename,
 							upward = true,
 							stop = vim.uv.os_homedir(),
