@@ -48,7 +48,7 @@ return {
 					root_markers = { ".oxlintrc.json" },
 				},
 				sqls = {},
-				terraformls = {},
+				tofuls = {},
 				yamlls = {},
 			}
 
