@@ -69,9 +69,9 @@ return {
 							".prettierrc.js",
 							".prettierrc.cjs",
 							".prettierrc.mjs",
-							".prettier.config.js",
-							".prettier.config.cjs",
-							".prettier.cofnig.mjs",
+							"prettier.config.js",
+							"prettier.config.cjs",
+							"prettier.config.mjs",
 						}, {
 							path = ctx.filename,
 							upward = true,
