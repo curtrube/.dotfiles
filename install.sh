@@ -15,6 +15,7 @@ sudo pacman -Syu --needed --noconfirm \
     hyprsunset
     hyprcursor
     hyprpicker
+    hyprpaper
     hyprland-preview-share-picker
     uwsm
 
@@ -61,7 +62,6 @@ sudo pacman -Syu --needed --noconfirm \
     libnotify
     mako
     swayosd
-    swaybg
 
     wl-clipboard
     imv
